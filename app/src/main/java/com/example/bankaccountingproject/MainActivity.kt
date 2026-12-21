@@ -1,6 +1,5 @@
 package com.example.bankaccountingproject
 
-
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -10,8 +9,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -33,8 +32,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.bankaccountingproject.ui.theme.BankAccountingProjectTheme
 import com.example.bankaccountingproject.model.AccountType
+import com.example.bankaccountingproject.ui.theme.BankAccountingProjectTheme
 import com.example.bankaccountingproject.ui.theme.CheckingScreen
 import com.example.bankaccountingproject.ui.theme.CreditScreen
 import com.example.bankaccountingproject.ui.theme.DebitScreen
@@ -55,10 +54,10 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-//Ui Part of the First page
+// UI Part of the First page
 
 @Composable
-fun Greeting (modifier: Modifier = Modifier) {
+fun Greeting(modifier: Modifier = Modifier) {
 
     var accountType by remember { mutableStateOf<AccountType?>(null) }
 
@@ -113,8 +112,6 @@ fun Greeting (modifier: Modifier = Modifier) {
 
                     Spacer(modifier = Modifier.height(60.dp))
 
-                    // Following are three options for account creation.
-                    // Using buttons to make that functionable
                     AccountButton("Debit Account") { accountType = AccountType.DEBIT }
 
                     Spacer(modifier = Modifier.height(12.dp))
@@ -130,7 +127,6 @@ fun Greeting (modifier: Modifier = Modifier) {
     }
 }
 
-
 @Composable
 fun AccountButton(text: String, onClick: () -> Unit) {
     Button(
@@ -142,8 +138,7 @@ fun AccountButton(text: String, onClick: () -> Unit) {
         colors = ButtonDefaults.buttonColors(
             containerColor = Color(0xFF0459A1),
             contentColor = Color.White
-        )
-        ,
+        ),
         elevation = ButtonDefaults.buttonElevation(
             defaultElevation = 6.dp,
             pressedElevation = 2.dp
@@ -153,12 +148,10 @@ fun AccountButton(text: String, onClick: () -> Unit) {
     }
 }
 
-
-
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
 fun GreetingPreview() {
     BankAccountingProjectTheme {
-    Greeting()
+        Greeting()
     }
 }
