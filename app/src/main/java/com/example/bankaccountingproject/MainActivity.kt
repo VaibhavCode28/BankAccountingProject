@@ -66,8 +66,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-// LOGIN UI HERE
-
+// LOGIN UI
 @Composable
 fun LoginScreen (modifier: Modifier = Modifier) {
 
@@ -83,7 +82,7 @@ fun LoginScreen (modifier: Modifier = Modifier) {
                 modifier = Modifier.fillMaxSize(),
             ) {
 
-                //BACKGROUND IMAGE HERE
+                //BACKGROUND IMAGE
                 Image(
                     painter = painterResource(id = R.drawable.fintrack_bg),
                     contentDescription = "login Background Image",
@@ -120,7 +119,7 @@ fun LoginScreen (modifier: Modifier = Modifier) {
 
 
                     ) {
-                        // Below is the first welcome text that will be displayed using box.
+
 
                         Text(
                             text = "Login",
@@ -140,7 +139,7 @@ fun LoginScreen (modifier: Modifier = Modifier) {
 
 
 
-                        // Below is the second text that will be displayed using column
+
 
                             AccountButton("Login") { accountType = AccountType.DEBIT }
 
